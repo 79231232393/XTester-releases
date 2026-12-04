@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:37:41.961031+00:00",
+  "updated": "2026-12-04T18:52:39.648750+00:00",
   "note": "run finished",
   "done": {
     "13-bossfight": {
@@ -90,7 +90,8 @@
     "FAIL sq-binance-story-en-v2: square Single-laptop cause and categorical no keys stolen exceed the cited investigation; exact media and caption not cleared.",
     "FAIL sq-binance-pays-en-v2: square Part 1 has no verified published_at + 10800s. 90% backing is an Oct 31 snapshot, not current recovery.",
     "FAIL sq-stop6-en-v1: square CMC index prices check, but index low is not an execution receipt; fictional fill and venue not distinguished. Exact video and caption review required.",
-    "FAIL tg-stop6-ru TARGET_PARTIAL"
+    "FAIL tg-stop6-ru TARGET_PARTIAL",
+    "FAIL sq-stop6-en-v2: square Exact media, caption, facts, safety and fresh history await independent writer review."
   ],
   "item_status": {
     "square-video-identify-20261103-reply": {
@@ -189,6 +190,16 @@
         "reason": "CMC index prices check, but index low is not an execution receipt; fictional fill and venue not distinguished. Exact video and caption review required.",
         "writer": "94ee271bc2ee",
         "video": "videos/sq-stop6-en-v1.mp4",
+        "poll_job": "3a0beb697556"
+      }
+    },
+    "sq-stop6-en-v2": {
+      "square_poll": {
+        "queue_commit": "f8f0d151b0ae803a9c2d4ce576ebe6d63edd0281",
+        "caption_sha256": "a15fdb10a150bf8e24ddcfa6ef6d47cf210679fe87ea0e856611ed0483c232e7",
+        "reason": "Exact media, caption, facts, safety and fresh history await independent writer review.",
+        "writer": "94ee271bc2ee",
+        "video": "videos/sq-stop6-en-v2.mp4",
         "poll_job": "3a0beb697556"
       }
     }
