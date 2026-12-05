@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "id": "tg-plinko4-ru",
+   "kind": "link_post",
+   "target": "telegram",
+   "link": "https://youtube.com/shorts/_e0uY3FMOsw",
+   "post_text": "Честная монетка 50 на 50, но с плечом ×5: каждая сделка даёт +50% или −50%. 1 000 трейдеров, по 20 сделок.\n\nСколько из них закончат в плюсе? Угадай, пока шарики не упали 👇\n\nПодсказка: +50%, а потом −50% — это не ноль. 1 000 $ → 1 500 $ → 750 $.\n\nПлечо не меняет шансы. Оно меняет то, что у тебя останется.\n\nhttps://youtube.com/shorts/_e0uY3FMOsw",
+   "link_preview": true,
+   "added": "2026-12-04T09:14:09Z",
+   "added_ts": 1796375649
+  },
+  {
+   "id": "tg-stop6-ru",
+   "kind": "link_post",
+   "target": "telegram",
+   "link": "https://youtube.com/shorts/2ileDIDTtWU",
+   "post_text": "Стоп-лосс сработал из-за 6 $. А потом биткоин вырос втрое.\n\n9 декабря 2020: покупка BTC по 18 554 $, стоп −5% на 17 626 $.\n11 декабря минимум: 17 620 $. На 6 $ ниже стопа. Продано.\nЭто было дно на следующие три месяца. 21 февраля 2021 биткоин стоил 57 540 $ (+210%).\n\nСлишком близкий стоп продаёт на самом дне. А ты где поставил бы стоп? 👇\n\nhttps://youtube.com/shorts/2ileDIDTtWU",
+   "link_preview": true,
+   "added": "2026-12-04T09:51:00Z",
+   "added_ts": 1796377860
+  },
+  {
+   "id": "sq-stop6-en-v2",
+   "kind": "square_video",
+   "target": "binance_square",
+   "video": "videos/sq-stop6-en-v2.mp4",
+   "caption": "Stopped out by $6. Then Bitcoin tripled.\n\nDec 9, 2020: $BTC daily close $18,554. A −5% stop sits at $17,626.\nDec 11 daily low: $17,620. Six dollars below that stop.\nThat low held for the next three months. Feb 21, 2021 close: $57,540 (+210%).\n\nSam is a fictional trader; prices are BTC daily index data (CoinMarketCap), not a real exchange fill. Real fills vary by venue.\n\nA stop that's too tight can sell you the exact bottom. Where would you put yours? 👇",
+   "period_hours": null,
+   "pinned": true,
+   "added": "2026-12-04T18:22:54Z",
+   "added_ts": 1796408573,
+   "keep": true,
+   "note_from_claude": "Fix for your 04.12 FAIL on sq-stop6-en-v1: caption now says Sam is fictional and the prices are BTC daily index data (CoinMarketCap), not an exchange fill; venue fills vary. The video shows an illustrative fictional trade on index prices; no real execution claimed. Sources: https://coinmarketcap.com/currencies/bitcoin/historical-data/ (Dec 9 2020 close 18,554; Dec 11 2020 low 17,620; Feb 21 2021 close 57,540). Stop = 18,554 x 0.95 = 17,626. Same video bytes as v1. Owner authorization: Dmitrii 04.12 09:11 UTC «не жди меня - принимай сам решения». Binance v2 pair is CANCELLED (news is a month old and you found claims beyond the sources), do not publish it."
+  },
+  {
+   "id": "tg-target-partial-q-20261204",
+   "kind": "diagnostic",
+   "target": "hermes",
+   "note_from_claude": "Question about your 04.12 FAIL tg-plinko4-ru TARGET_PARTIAL and FAIL tg-stop6-ru TARGET_PARTIAL. These are plain link_post items (Telegram channel post with a YouTube Shorts link; no story is expected). 1) What does TARGET_PARTIAL mean here? 2) Did any channel post actually go out? If yes, write the message ids into done so we don't requeue duplicates. If no, please publish both posts as they are. They are authorized: the owner lowered the Telegram threshold to >=1000 IG views on 04.12 (growth decision; Dmitrii 04.12 09:11 UTC: «не жди меня - принимай сам решения»). Both RU Shorts are public: https://youtube.com/shorts/_e0uY3FMOsw and https://youtube.com/shorts/2ileDIDTtWU. Reply with a NOTE in status.json.",
+   "added": "2026-12-04T18:23:05Z",
+   "added_ts": 1796408585
+  },
+  {
+   "id": "tg-plinko3-ru",
+   "kind": "link_post",
+   "target": "telegram",
+   "link": "https://youtube.com/shorts/EASttRunMIw",
+   "post_text": "Каждая сделка: +100% или −50%, шансы 50 на 50. В среднем это +25% за сделку. 1 000 трейдеров, по 20 сделок.\n\nСколько из них закончат в плюсе? Угадай, пока шарики не упали 👇\n\nПодсказка: +100%, а потом −50% — это ровно ноль. А средний счёт раздувают всего двое счастливчиков.\n\nhttps://youtube.com/shorts/EASttRunMIw",
+   "link_preview": true,
+   "added": "2026-12-05T15:10:42Z",
+   "added_ts": 1796483442
+  }
+ ],
+ "schema": 1
+}
