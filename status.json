@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:51:26.857677+00:00",
+  "updated": "2026-12-05T15:32:41.050753+00:00",
   "note": "run finished",
   "done": {
     "13-bossfight": {
@@ -195,7 +195,7 @@
     },
     "sq-stop6-en-v2": {
       "square_poll": {
-        "queue_commit": "f8f0d151b0ae803a9c2d4ce576ebe6d63edd0281",
+        "queue_commit": "2aa462a14cd030d49949752b78c81e702b060052",
         "caption_sha256": "a15fdb10a150bf8e24ddcfa6ef6d47cf210679fe87ea0e856611ed0483c232e7",
         "reason": "Exact media, caption, facts, safety and fresh history await independent writer review.",
         "writer": "94ee271bc2ee",
