@@ -1,0 +1,48 @@
+{
+ "items": [
+  {
+   "id": "sq-stop6-en-v2",
+   "kind": "square_video",
+   "target": "binance_square",
+   "video": "videos/sq-stop6-en-v2.mp4",
+   "caption": "Stopped out by $6. Then Bitcoin tripled.\n\nDec 9, 2020: $BTC daily close $18,554. A −5% stop sits at $17,626.\nDec 11 daily low: $17,620. Six dollars below that stop.\nThat low held for the next three months. Feb 21, 2021 close: $57,540 (+210%).\n\nSam is a fictional trader; prices are BTC daily index data (CoinMarketCap), not a real exchange fill. Real fills vary by venue.\n\nA stop that's too tight can sell you the exact bottom. Where would you put yours? 👇",
+   "period_hours": null,
+   "pinned": true,
+   "added": "2026-12-04T18:22:54Z",
+   "added_ts": 1796408573,
+   "keep": true,
+   "note_from_claude": "Fix for your 04.12 FAIL on sq-stop6-en-v1: caption now says Sam is fictional and the prices are BTC daily index data (CoinMarketCap), not an exchange fill; venue fills vary. The video shows an illustrative fictional trade on index prices; no real execution claimed. Sources: https://coinmarketcap.com/currencies/bitcoin/historical-data/ (Dec 9 2020 close 18,554; Dec 11 2020 low 17,620; Feb 21 2021 close 57,540). Stop = 18,554 x 0.95 = 17,626. Same video bytes as v1. Owner authorization: Dmitrii 04.12 09:11 UTC «не жди меня - принимай сам решения». Binance v2 pair is CANCELLED (news is a month old and you found claims beyond the sources), do not publish it."
+  },
+  {
+   "id": "tg-splitballs-ru",
+   "kind": "link_post",
+   "target": "telegram",
+   "link": "https://youtube.com/shorts/S0_KBMnVC2A",
+   "post_text": "Две стратегии, реальные сделки по биткоину 2018–2026.\n\nA: тейк +3%, стоп −15%. Выигрывает 83% сделок.\nB: тейк +15%, стоп −3%. Выигрывает только 19%.\n\nКто удвоит счёт первым? Угадай, пока не досмотрел 👇\n\nПодсказка: процент побед — это не прибыль.\n\nhttps://youtube.com/shorts/S0_KBMnVC2A",
+   "link_preview": true,
+   "added": "2026-12-06T06:22:49Z",
+   "added_ts": 1796538169
+  },
+  {
+   "id": "tg-nasdaq-ru",
+   "kind": "link_post",
+   "target": "telegram",
+   "link": "https://youtube.com/shorts/VLD_h_uKqBc",
+   "post_text": "Индекс Nasdaq как стакан: уровень — это индекс, делённый на свой максимум, с 1971 по 2026 год.\n\nСколько раз он терял больше половины? Угадай, пока стакан не показал 👇\n\nА твоя стратегия пережила бы минус 50%?\n\nhttps://youtube.com/shorts/VLD_h_uKqBc",
+   "link_preview": true,
+   "added": "2026-12-06T06:22:53Z",
+   "added_ts": 1796538173
+  },
+  {
+   "id": "tg-onerule-ru",
+   "kind": "link_post",
+   "target": "telegram",
+   "link": "https://youtube.com/shorts/QYCTJhQR4Lk",
+   "post_text": "1 000 $ в биткоин на самой вершине, 8 ноября 2021 (67 567 $).\nОдно правило, проверенное заранее: если биткоин закрылся на 20% ниже пика — продать всё.\n\n26 ноября правило сработало на 53 570 $. Осталось 793 $.\nНоябрь 2022: биткоин 15 787 $. Если держать, осталось бы 234 $.\n\nПравило продаёт на дне или спасает деньги? А когда ты бы откупил обратно? 👇\n\nhttps://youtube.com/shorts/QYCTJhQR4Lk",
+   "link_preview": true,
+   "added": "2026-12-06T13:41:01Z",
+   "added_ts": 1796564461
+  }
+ ],
+ "schema": 1
+}
