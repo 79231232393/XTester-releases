@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:26:38.641688+00:00",
+  "updated": "2026-12-15T11:28:30.997362+00:00",
   "note": "run finished",
   "done": {
     "13-bossfight": {
@@ -144,13 +144,13 @@
     },
     "tg-comments-replies-1": {
       "state": "active_partial",
-      "checked_at": "2026-12-15T08:26:37.821907+00:00",
+      "checked_at": "2026-12-15T11:28:30.439140+00:00",
       "job_id": "00fa5fd84f34",
       "interval_minutes": 180,
       "telegram": {
         "state": "read_ok",
-        "checked_at": "2026-12-15T08:25:53.941425+00:00",
-        "last_good_read_at": "2026-12-15T08:25:53.941425+00:00",
+        "checked_at": "2026-12-15T11:27:54.382897+00:00",
+        "last_good_read_at": "2026-12-15T11:27:54.382897+00:00",
         "current_threads_reviewed": true,
         "post_count": 100,
         "reviewed_comment_ids": [
@@ -166,10 +166,10 @@
         "state": "blocked_comment_api_unavailable",
         "reply_count": 0,
         "NOTE": "Owned feed username polius2007 verified. Comment counters unchanged. Comment bodies and authors not reviewed; COMMENT_API_UNAVAILABLE unchanged. No sends attempted.",
-        "checked_at": "2026-12-15T08:26:04.333045+00:00",
+        "checked_at": "2026-12-15T11:28:06.433097+00:00",
         "blocker": "COMMENT_API_UNAVAILABLE",
         "comment_bodies_reviewed": false,
-        "unique_posts": 265,
+        "unique_posts": 266,
         "comment_counters": {
           "372255207843172": 4,
           "380853705525088": 4,
