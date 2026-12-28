@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:39:37.648610+00:00",
+  "updated": "2026-12-28T07:50:48.961710+00:00",
   "note": "run finished",
   "done": {
     "13-bossfight": {
@@ -144,13 +144,13 @@
     },
     "tg-comments-replies-1": {
       "state": "active_partial",
-      "checked_at": "2026-12-27T01:39:36.360907+00:00",
+      "checked_at": "2026-12-28T07:50:47.317596+00:00",
       "job_id": "00fa5fd84f34",
       "interval_minutes": 180,
       "telegram": {
         "state": "read_ok",
-        "checked_at": "2026-12-27T01:38:36.600562+00:00",
-        "last_good_read_at": "2026-12-27T01:38:36.600562+00:00",
+        "checked_at": "2026-12-28T07:49:37.747474+00:00",
+        "last_good_read_at": "2026-12-28T07:49:37.747474+00:00",
         "current_threads_reviewed": true,
         "post_count": 100,
         "reviewed_comment_ids": [
@@ -166,20 +166,21 @@
         "state": "blocked_comment_api_unavailable",
         "reply_count": 0,
         "NOTE": "Owned post counter increased; only counters visible. No reply attempted.",
-        "checked_at": "2026-12-27T01:38:58.771916+00:00",
+        "checked_at": "2026-12-28T07:50:05.489263+00:00",
         "blocker": "COMMENT_API_UNAVAILABLE",
         "comment_bodies_reviewed": false,
-        "unique_posts": 285,
+        "unique_posts": 288,
         "comment_counters": {
           "372255207843172": 4,
+          "403646008552982": 1,
           "402856986954525": 2,
           "380853705525088": 4,
           "379346865303487": 2
         },
         "counter_changes": {
-          "402856986954525": {
-            "before": 1,
-            "after": 2
+          "403646008552982": {
+            "before": 0,
+            "after": 1
           }
         }
       },
